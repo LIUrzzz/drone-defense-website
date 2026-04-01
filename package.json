@@ -1,0 +1,10 @@
+{
+  "name": "drone-defense-website",
+  "version": "1.0.0",
+  "description": "无人机反制企业官网",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
